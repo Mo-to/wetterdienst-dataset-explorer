@@ -1,0 +1,29 @@
+{
+  "radiation": {
+    "url": "https://opendata.dwd.de/climate_environment/CDC/derived_germany/climate/hourly/duett/",
+    "raw_path_pattern": "duett/radiation_global/recent/stundenwerte_duett_FG_*/produkt_fg_duett*",
+    "output_csv": "radiation_all.csv",
+    "output_feather": "radiation_all.feather",
+    "parser": "parser.radiation_parser.parse",
+    "keep_source": true,
+    "separator": ";"
+  },
+  "temperature": {
+    "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/hourly/air_temperature/",
+    "raw_path_pattern": "air_temperature/recent/stundenwerte_TU_*/produkt_tu*",
+    "output_csv": "temperature_all.csv",
+    "output_feather": "temperature_all.feather",
+    "parser": null,
+    "keep_source": false,
+    "separator": ";"
+  },
+  "solar": {
+    "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/hourly/solar/",
+    "raw_path_pattern": "solar/stundenwerte_ST_*/produkt_st*",
+    "output_csv": "solar_all.csv",
+    "output_feather": "solar_all.feather",
+    "parser": "parser.solar_parser.parse",
+    "keep_source": true,
+    "separator": ";"
+  }
+}

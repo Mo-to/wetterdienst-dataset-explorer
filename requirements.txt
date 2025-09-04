@@ -1,0 +1,5 @@
+requests # 2.32.5
+beautifulsoup4 # beautifulsoup4-4.13.5 was used
+pandas # pandas-2.3.2 with numpy-2.3.2
+pyarrow # pyarrow-21.0.0
+geodistpy # geodistpy-0.1.3
