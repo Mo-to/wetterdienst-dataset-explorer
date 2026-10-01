@@ -7,25 +7,23 @@
 A lightweight and modular Python toolkit to **download and parse open meteorological datasets** from the
 [Deutscher Wetterdienst (DWD) Climate Data Center](https://opendata.dwd.de/climate_environment/).
 
-This repository was developed as a **side project** to support
-**Finn Nerlich’s Master's thesis**:
+This repository was developed as a **side project** to support my master thesis:
 
-> *"Efficiency Analysis of a Photovoltaic System – Development and Application of a Measurement Method for Determining the Efficiency of PV-Systems under Real Conditions"*
+> *Nerlich, Finn, "Efficiency Analysis of a Photovoltaic System – Development and Application of a Measurement Method for Determining the Efficiency of PV-Systems under Real Conditions"*
 > University of Bremen, 2025.
 
 ---
 
 ## ✨ Project Goals
 
-This project was built to **simplify access to [DWD datasets](https://opendata.dwd.de)** for research purposes and make them easier to process and analyze and keep them up to date. It provides:
+This project was built to simplify access to **[DWD datasets](https://opendata.dwd.de)** for research purposes and make them easier to process and analyze and keep them up to date. It provides:
 
 * 📂 **Automated data download** via a recursive web scraper
 * 🛠 **Custom Parser Definition** using the config (irradiance, solar, temperature, …)
-* 🧩 **JSON-based configuration** for easy scaling to new datasets
-* 🔍 Focus on **clarity and simplicity** rather than long-term feature development
+* 🧩 **JSON-based configuration** for easy scaling and addition of new datasets
 
-⚠️ **Note:** This repository is **archived** and has no ongoing development goals.
-However, **community contributions are welcome**—especially new or generalized parsers for the different dataset types.
+⚠️ **Note:** This repository is **archived** and has no ongoing dev. goals.
+However, **community contributions are welcome**, especially new or generalized parsers for the different dataset types or future changes after archiving.
 
 ---
 
@@ -34,10 +32,9 @@ However, **community contributions are welcome**—especially new or generalized
 * 🔽 Download entire dataset directories from Open Data Server of the German Meteorological Service (DWD)
 * 📝 Concatenate raw text data into structured CSV & Feather files
 * 🧮 Apply data cleaning & timestamp corrections (WOZ/MEZ logic) using custom parsers
-* 🔗 Simple and scriptable for reproducible research workflows
 
 ⚠️ **Note:** This repository is written as flexible as possible while keeping the code simple. The structure is mainly focused
-on the datasets used in the underlying research (irradiance, temperature, solar). Due to the variety of dataset formats, the current workflow approach is may not fully applicable for all DWD datasets.
+on the datasets used in the underlying research (irradiance, temperature, solar). Due to the variety of dataset formats, the current workflow approach may not fully support your personal use-case or is applicable at all for your specific DWD datasets.
 
 ---
 
@@ -91,7 +88,7 @@ Example:
 
 ---
 
-## 🧩 Writing Your Own Parser
+## Writing Your Own Parser
 
 To add a new dataset:
 
